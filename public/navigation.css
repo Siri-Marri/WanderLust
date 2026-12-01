@@ -1,0 +1,65 @@
+/* Keep the two primary account actions available in the compact header. */
+@media (max-width: 1000px) {
+  .actions .btn:nth-child(1),
+  .actions .btn:nth-child(2) {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 650px) {
+  .actions .btn:nth-child(1),
+  .actions .btn:nth-child(2) {
+    display: none;
+  }
+}
+
+.savedItineraries {
+  margin-top: 34px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.savedItinerary {
+  margin-top: 16px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 24px #10213c0d;
+}
+
+.savedHead,
+.savedDay {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.savedHead h3 {
+  margin: 10px 0 0;
+}
+
+.savedDays {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.savedDay {
+  display: block;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--bg);
+}
+
+.savedDay span,
+.savedDay p {
+  display: block;
+  margin: 7px 0 0;
+  color: var(--mut);
+  font-size: 13px;
+}

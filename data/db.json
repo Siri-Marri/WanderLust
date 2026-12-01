@@ -1,0 +1,673 @@
+{
+  "businesses": [
+    {
+      "id": "f24ef969-715a-4b48-b8e1-dfda837e7cdd",
+      "name": "Lahari lake view hotel",
+      "category": "Hotel / Homestay",
+      "location": "Hyderabad",
+      "contact": "abc@gmail.com",
+      "price": 5000,
+      "description": "ujcdnc",
+      "offerings": [
+        "local stay near to major tousrist attractiona"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 0,
+      "image": "/images/resort.jpg",
+      "capacity": 5,
+      "unitLabel": "Rooms",
+      "createdAt": "2026-11-26T10:16:00.278Z"
+    },
+    {
+      "id": "7871eb5c-a5bd-474d-a07e-6b13833af43a",
+      "name": "Lahari Cafe",
+      "category": "Restaurant / Cafe",
+      "location": "Hyderabad",
+      "contact": "lahari@gmail.com",
+      "price": 4500,
+      "description": "A peaceful experience for coffee lovers",
+      "offerings": [
+        "meals",
+        "drinks"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 0,
+      "image": "/images/resort.jpg",
+      "capacity": 5,
+      "unitLabel": "Tables",
+      "createdAt": "2026-09-12T04:20:17.059Z"
+    },
+    {
+      "id": "3ecab835-34b1-4c90-a3e6-54c96c77982b",
+      "name": "Sam Tours and Travels",
+      "category": "Travel Agency",
+      "location": "Kolkata",
+      "contact": "samtours@gmail.com",
+      "price": 5000,
+      "description": "Join us for a comfortable ride and full fledged travel experience",
+      "offerings": [
+        "Local guide",
+        "driver"
+      ],
+      "verified": true,
+      "hiddenGem": false,
+      "rating": 0,
+      "image": "/images/resort.jpg",
+      "capacity": 3,
+      "unitLabel": "Passes",
+      "createdAt": "2026-09-11T17:42:44.573Z"
+    },
+    {
+      "id": "f6a0fb1d-eb94-4acc-9425-db0a123ba51a",
+      "name": "Sahithi Jwellery",
+      "category": "Local Experience",
+      "location": "Hyderabad",
+      "contact": "9876543667",
+      "price": 50000,
+      "description": "asdfvbnm",
+      "offerings": [
+        "necklace",
+        "earrings",
+        "bracelets"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 0,
+      "image": "/images/resort.jpg",
+      "capacity": 3,
+      "unitLabel": "Passes",
+      "createdAt": "2026-09-11T16:01:08.739Z"
+    },
+    {
+      "id": "d8b61c32-8301-4d59-8c79-db0258e3d763",
+      "name": "Sea view",
+      "category": "Hotel / Homestay",
+      "location": "Dwaraka, Gujarat",
+      "contact": "985623567",
+      "price": 12000,
+      "description": "A luxury, feel good stay point with beautiful sea view nearby temples",
+      "offerings": [
+        "Rooms",
+        "Food"
+      ],
+      "verified": true,
+      "hiddenGem": false,
+      "rating": 0,
+      "image": "/images/resort.jpg",
+      "capacity": 4,
+      "unitLabel": "Rooms",
+      "createdAt": "2026-09-11T15:47:20.153Z"
+    },
+    {
+      "id": "dda835ff-0cf2-46b0-9a48-bd52da1fb080",
+      "name": "Aadya tours and travels",
+      "category": "Travel Agency",
+      "location": "Bangalore",
+      "contact": "aadyatravels@gmail.com",
+      "price": 8000,
+      "description": "Make your trip memorable and fun experience",
+      "offerings": [
+        "Local travel",
+        "vehicles",
+        "drivers and fun travel experience"
+      ],
+      "verified": true,
+      "hiddenGem": false,
+      "rating": 0,
+      "image": "/images/resort.jpg",
+      "capacity": 3,
+      "unitLabel": "Passes",
+      "createdAt": "2026-09-11T15:45:19.981Z"
+    },
+    {
+      "id": "7ab0bb0f-b19e-4b42-9b43-f6cd3637e682",
+      "name": "Hello",
+      "category": "Restaurant / Cafe",
+      "location": "Munnar, Kerala",
+      "contact": "9876534567",
+      "price": 7500,
+      "description": "A peaceful cafe with lots of greenery",
+      "offerings": [
+        "traditional kerala food"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 0,
+      "image": "/images/resort.jpg",
+      "capacity": 6,
+      "unitLabel": "Tables",
+      "createdAt": "2026-09-10T14:09:40.433Z"
+    },
+    {
+      "id": "local-pashmina-artisans",
+      "name": "Pashmina Artisan Weavers Co-op",
+      "category": "Local Experience",
+      "location": "Kashmir",
+      "contact": "artisans@voyageiq.local",
+      "price": 850,
+      "description": "Handmade pashmina shawls and a responsible weaving demonstration from a local artisan cooperative.",
+      "offerings": [
+        "Handmade Pashmina Shawls",
+        "Artisan Workshop",
+        "Fair Trade"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 4.8,
+      "image": "/images/textiles.jpg",
+      "capacity": 20,
+      "unitLabel": "Passes"
+    },
+    {
+      "id": "local-kashmir-jewellery-house",
+      "name": "Kashmir Heritage Jewellery House",
+      "category": "Local Experience",
+      "location": "Kashmir",
+      "contact": "jewellery@voyageiq.local",
+      "price": 950,
+      "description": "Discover handcrafted Kashmiri jewellery, silver filigree, and traditional designs from local makers.",
+      "offerings": [
+        "Handcrafted Jewellery",
+        "Silver Filigree",
+        "Local Designers"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 4.8,
+      "image": "/images/jewellery.jpg",
+      "capacity": 12,
+      "unitLabel": "Passes"
+    },
+    {
+      "id": "local-wayanad-spice-growers",
+      "name": "Wayanad Spice & Honey Growers",
+      "category": "Local Experience",
+      "location": "Wayanad",
+      "contact": "growers@voyageiq.local",
+      "price": 650,
+      "description": "Meet organic spice and wild honey growers, learn about the harvest, and take home local products.",
+      "offerings": [
+        "Organic Spices",
+        "Wild Honey",
+        "Farm Visit"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 4.7,
+      "image": "/images/spices.jpg",
+      "capacity": 15,
+      "unitLabel": "Passes"
+    },
+    {
+      "id": "local-pottery-workshop",
+      "name": "Old Town Pottery Workshop",
+      "category": "Local Experience",
+      "location": "Kashmir",
+      "contact": "pottery@voyageiq.local",
+      "price": 1200,
+      "description": "Handmade clay pottery and terracotta workshop tours led by local makers.",
+      "offerings": [
+        "Handmade Pottery",
+        "Terracotta Workshop",
+        "Local Makers"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 4.8,
+      "image": "/images/pottery.jpg",
+      "capacity": 12,
+      "unitLabel": "Passes"
+    },
+    {
+      "id": "b1",
+      "name": "Grand Himalayan Resort",
+      "category": "Hotel / Homestay",
+      "location": "Kashmir",
+      "price": 9500,
+      "description": "Mountain-view rooms, spa and complimentary breakfast near serene valley landscapes.",
+      "offerings": [
+        "Mountain View",
+        "Spa",
+        "Free Breakfast"
+      ],
+      "verified": true,
+      "hiddenGem": false,
+      "rating": 4.9,
+      "image": "/images/resort.jpg",
+      "capacity": 8,
+      "unitLabel": "Rooms"
+    },
+    {
+      "id": "b2",
+      "name": "Zenith Bamboo Villa",
+      "category": "Hotel / Homestay",
+      "location": "Wayanad",
+      "price": 4800,
+      "description": "Eco-friendly bamboo villa with organic meals and a local guide experience.",
+      "offerings": [
+        "Eco-Friendly",
+        "Local Guide",
+        "Organic Meals"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 4.8,
+      "image": "/images/villa.jpg",
+      "capacity": 5,
+      "unitLabel": "Rooms"
+    },
+    {
+      "id": "b3",
+      "name": "Amalfi Azure Cliff Hotel",
+      "category": "Hotel / Homestay",
+      "location": "Amalfi",
+      "price": 16500,
+      "description": "Cliffside stay with sea view, private beach and infinity pool.",
+      "offerings": [
+        "Sea View",
+        "Private Beach",
+        "Infinity Pool"
+      ],
+      "verified": true,
+      "hiddenGem": false,
+      "rating": 4.9,
+      "image": "/images/cliff.jpg",
+      "capacity": 6,
+      "unitLabel": "Rooms"
+    },
+    {
+      "id": "b4",
+      "name": "Saffron Spice Kitchen",
+      "category": "Restaurant / Cafe",
+      "location": "Kashmir",
+      "price": 2000,
+      "description": "Traditional Kashmiri cuisine, local ingredients and an intimate cultural dining experience.",
+      "offerings": [
+        "Kashmiri Cuisine",
+        "Local Ingredients",
+        "Cultural Dining"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 4.7,
+      "image": "/images/textiles.jpg",
+      "capacity": 10,
+      "unitLabel": "Tables"
+    },
+    {
+      "id": "b5",
+      "name": "Valley Artisan Collective",
+      "category": "Local Experience",
+      "location": "Kashmir",
+      "price": 1200,
+      "description": "Meet local artisans and discover handwoven crafts, papier-mâché and community stories.",
+      "offerings": [
+        "Handicrafts",
+        "Local Artists",
+        "Cultural Storytelling"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 4.9,
+      "image": "/images/textiles.jpg",
+      "capacity": 20,
+      "unitLabel": "Passes"
+    },
+    {
+      "id": "b6",
+      "name": "Misty Peak Trek & Trails",
+      "category": "Activities & Tours",
+      "location": "Wayanad",
+      "price": 1800,
+      "description": "Small-group forest trail led by local guides, designed around less-crowded viewpoints.",
+      "offerings": [
+        "Local Guide",
+        "Nature Trail",
+        "Small Groups"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 4.8,
+      "image": "/images/villa.jpg",
+      "capacity": 12,
+      "unitLabel": "Passes"
+    },
+    {
+      "id": "b7",
+      "name": "Kyoto Lantern Walks",
+      "category": "Activities & Tours",
+      "location": "Kyoto",
+      "price": 3200,
+      "description": "Evening neighbourhood walk focused on temples, traditional houses and quiet lanes.",
+      "offerings": [
+        "Culture",
+        "Evening Walk",
+        "Local Stories"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 4.8,
+      "image": "/images/kyoto.jpg",
+      "capacity": 15,
+      "unitLabel": "Passes"
+    },
+    {
+      "id": "b8",
+      "name": "Coastal Culture Cafe",
+      "category": "Restaurant / Cafe",
+      "location": "Amalfi",
+      "price": 2500,
+      "description": "Family-run coastal cafe featuring regional food and locally made products.",
+      "offerings": [
+        "Sea View",
+        "Local Food",
+        "Family Run"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 4.6,
+      "image": "/images/amalfi.jpg",
+      "capacity": 7,
+      "unitLabel": "Tables"
+    },
+    {
+      "id": "b9",
+      "name": "Hidden Valley Homestay",
+      "category": "Hotel / Homestay",
+      "location": "Kashmir",
+      "price": 5200,
+      "description": "Community-run homestay with village walks and home-cooked meals.",
+      "offerings": [
+        "Village Walk",
+        "Home Food",
+        "Community Run"
+      ],
+      "verified": true,
+      "hiddenGem": true,
+      "rating": 4.9,
+      "image": "/images/resort.jpg",
+      "capacity": 3,
+      "unitLabel": "Rooms"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "80203e59-e8c6-46b0-8bff-7bae1493e566",
+      "userId": "93d00297-86b8-4318-9249-55e9f3b09d76",
+      "businessId": "f6a0fb1d-eb94-4acc-9425-db0a123ba51a",
+      "businessName": "Sahithi Jwellery",
+      "category": "ACTIVITY",
+      "location": "Hyderabad",
+      "date": "2026-11-30",
+      "guests": 3,
+      "units": 3,
+      "amount": 150000,
+      "status": "Confirmed",
+      "createdAt": "2026-11-26T10:23:44.855Z"
+    },
+    {
+      "id": "c0da3d3c-890e-418b-94b4-ff8ee3e06513",
+      "userId": "93d00297-86b8-4318-9249-55e9f3b09d76",
+      "businessId": "f24ef969-715a-4b48-b8e1-dfda837e7cdd",
+      "businessName": "Lahari lake view hotel",
+      "category": "HOTEL",
+      "location": "Hyderabad",
+      "date": "2026-11-26",
+      "guests": 5,
+      "units": 4,
+      "amount": 20000,
+      "status": "Confirmed",
+      "createdAt": "2026-11-26T10:23:27.875Z"
+    },
+    {
+      "id": "9c06ab57-09f0-4af0-851c-a09468abd332",
+      "userId": "4195df7e-7202-435d-b675-8a1dc6d99716",
+      "businessId": "7871eb5c-a5bd-474d-a07e-6b13833af43a",
+      "businessName": "Lahari Cafe",
+      "category": "RESTAURANT",
+      "location": "Hyderabad",
+      "date": "2026-09-17",
+      "guests": 3,
+      "units": 1,
+      "amount": 4500,
+      "status": "Reserved",
+      "createdAt": "2026-09-12T04:21:22.378Z"
+    },
+    {
+      "id": "cfec9fe3-1723-4b85-9d2c-ec7f1e959d10",
+      "userId": "4195df7e-7202-435d-b675-8a1dc6d99716",
+      "businessId": "b1",
+      "businessName": "Grand Himalayan Resort",
+      "category": "HOTEL",
+      "location": "Kashmir",
+      "date": "2026-09-16",
+      "guests": 4,
+      "units": 2,
+      "amount": 19000,
+      "status": "Confirmed",
+      "createdAt": "2026-09-11T17:18:39.010Z"
+    },
+    {
+      "id": "e599ddd9-3104-4fcb-99cb-ee1aa164f169",
+      "businessId": "7ab0bb0f-b19e-4b42-9b43-f6cd3637e682",
+      "businessName": "Hello",
+      "category": "RESTAURANT",
+      "location": "Munnar, Kerala",
+      "date": "2026-09-17",
+      "guests": 6,
+      "units": 1,
+      "amount": 7500,
+      "status": "Reserved",
+      "createdAt": "2026-09-10T14:27:26.949Z"
+    },
+    {
+      "id": "883d2467-a2fd-445a-b0d5-b3d55a292114",
+      "businessId": "b3",
+      "businessName": "Amalfi Azure Cliff Hotel",
+      "category": "HOTEL",
+      "location": "Amalfi",
+      "date": "2026-09-10",
+      "guests": 3,
+      "units": 1,
+      "amount": 16500,
+      "status": "Confirmed",
+      "createdAt": "2026-09-10T13:48:25.584Z"
+    },
+    {
+      "id": "bk1",
+      "businessId": "b1",
+      "businessName": "Grand Himalayan Resort",
+      "category": "HOTEL",
+      "location": "Kashmir",
+      "date": "2026-06-12",
+      "guests": 2,
+      "units": 1,
+      "amount": 18500,
+      "status": "Confirmed"
+    },
+    {
+      "id": "bk2",
+      "businessId": "b4",
+      "businessName": "Saffron Spice Kitchen",
+      "category": "RESTAURANT",
+      "location": "Kashmir",
+      "date": "2026-06-13",
+      "guests": 4,
+      "units": 1,
+      "amount": 2000,
+      "status": "Reserved"
+    }
+  ],
+  "itineraries": [
+    {
+      "id": "8620a710-087e-4aa2-95bd-317f309293dd",
+      "destination": "Kashmir",
+      "days": 2,
+      "pace": "Balanced",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Srinagar Highlights",
+          "stops": [
+            {
+              "id": "ai-Kashmir-1-0",
+              "name": "Dal Lake",
+              "category": "Famous Attraction",
+              "location": "Kashmir",
+              "description": "Iconic floating houseboats and shikaras offering scenic views of the Dal Lake in Srinagar.",
+              "offerings": [
+                "Popular attraction"
+              ],
+              "verified": false,
+              "hiddenGem": false,
+              "rating": 0,
+              "image": "/images/kashmir.jpg",
+              "capacity": 0,
+              "unitLabel": "Places",
+              "isFallback": true,
+              "isAiSuggested": true
+            },
+            {
+              "id": "local-pashmina-artisans",
+              "name": "Pashmina Artisan Weavers Co-op",
+              "category": "Local Experience",
+              "location": "Kashmir",
+              "contact": "artisans@voyageiq.local",
+              "price": 850,
+              "description": "Handmade pashmina shawls and a responsible weaving demonstration from a local artisan cooperative.",
+              "offerings": [
+                "Handmade Pashmina Shawls",
+                "Artisan Workshop",
+                "Fair Trade"
+              ],
+              "verified": true,
+              "hiddenGem": true,
+              "rating": 4.8,
+              "image": "/images/kashmir.jpg",
+              "capacity": 20,
+              "unitLabel": "Passes"
+            },
+            {
+              "id": "b4",
+              "name": "Saffron Spice Kitchen",
+              "category": "Restaurant / Cafe",
+              "location": "Kashmir",
+              "price": 2000,
+              "description": "Traditional Kashmiri cuisine, local ingredients and an intimate cultural dining experience.",
+              "offerings": [
+                "Kashmiri Cuisine",
+                "Local Ingredients",
+                "Cultural Dining"
+              ],
+              "verified": true,
+              "hiddenGem": true,
+              "rating": 4.7,
+              "image": "/images/kashmir.jpg",
+              "capacity": 10,
+              "unitLabel": "Tables"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Mughal Gardens & Crafts",
+          "stops": [
+            {
+              "id": "ai-Kashmir-2-0",
+              "name": "Shalimar Bagh",
+              "category": "Famous Attraction",
+              "location": "Kashmir",
+              "description": "Historic Mughal garden featuring terraced lawns, fountains, and a view of the Dal Lake.",
+              "offerings": [
+                "Popular attraction"
+              ],
+              "verified": false,
+              "hiddenGem": false,
+              "rating": 0,
+              "image": "/images/kashmir.jpg",
+              "capacity": 0,
+              "unitLabel": "Places",
+              "isFallback": true,
+              "isAiSuggested": true
+            },
+            {
+              "id": "local-pottery-workshop",
+              "name": "Old Town Pottery Workshop",
+              "category": "Local Experience",
+              "location": "Kashmir",
+              "contact": "pottery@voyageiq.local",
+              "price": 1200,
+              "description": "Handmade clay pottery and terracotta workshop tours led by local makers.",
+              "offerings": [
+                "Handmade Pottery",
+                "Terracotta Workshop",
+                "Local Makers"
+              ],
+              "verified": true,
+              "hiddenGem": true,
+              "rating": 4.8,
+              "image": "/images/kashmir.jpg",
+              "capacity": 12,
+              "unitLabel": "Passes"
+            },
+            {
+              "id": "b5",
+              "name": "Valley Artisan Collective",
+              "category": "Local Experience",
+              "location": "Kashmir",
+              "price": 1200,
+              "description": "Meet local artisans and discover handwoven crafts, papier-mâché and community stories.",
+              "offerings": [
+                "Handicrafts",
+                "Local Artists",
+                "Cultural Storytelling"
+              ],
+              "verified": true,
+              "hiddenGem": true,
+              "rating": 4.9,
+              "image": "/images/kashmir.jpg",
+              "capacity": 20,
+              "unitLabel": "Passes"
+            }
+          ]
+        }
+      ],
+      "recommendedStopsPerDay": 3,
+      "usedFallback": false,
+      "note": "AI planned famous attractions, hidden spots, and admin-verified businesses for your trip.",
+      "createdAt": "2026-09-10T15:44:14.879Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "464f8b96-cff2-4872-816b-8fed94cca776",
+      "name": "Siri",
+      "email": "siri@gmail.com",
+      "passwordHash": "d38a5650f0e0fe1c1901600a72b7f1f0:57b48b60c9720e626fd8040bf5c3ae6531c40cc7d97736545b04807cd61faa0ca410b03a7debc436c2bf646a8f2c667e823dc9b28a80620eeb29296cab790480",
+      "createdAt": "2026-09-11T17:16:03.487Z"
+    },
+    {
+      "id": "4195df7e-7202-435d-b675-8a1dc6d99716",
+      "name": "Sahithi",
+      "email": "sahithi@gmail.com",
+      "passwordHash": "6ed9c6ff0bc7a927ad24114181e8e4ce:5316a06cde037e9bd6835b59d10a754cb7fd6c7ce163d19777de9554c13d723591fd5204f486101edf3dddbcb5d8d5de5d86e0eb07b23ca291dd8f444d90c397",
+      "createdAt": "2026-09-11T17:17:53.721Z"
+    },
+    {
+      "id": "a6c16421-25a0-4aad-9378-be142e459579",
+      "name": "Manisha",
+      "email": "manisha@123",
+      "passwordHash": "d3663d1490911236e0a5d9c8f7fdcfc9:1ea1307118d23a6f569641999e2e0c1db8588e07435b05a8aa8b7989480279a437b95cfe3c187e288ca2d7de74d88e0258e8a829ae794377023ad0330514323e",
+      "createdAt": "2026-09-12T03:55:42.198Z"
+    },
+    {
+      "id": "93d00297-86b8-4318-9249-55e9f3b09d76",
+      "name": "siri",
+      "email": "siri1@gmail.com",
+      "passwordHash": "79e644ac95b56531de7235ad0bd188ce:8a0ff9ca967b8941ca0986dfeea1ad5bbed6278e591efc08b5dff8766cfd9c2dc39d22bc7c381d3237837074216211ceefbde259e332fac4c2911c0e553d45d6",
+      "createdAt": "2026-11-26T10:18:02.657Z"
+    }
+  ]
+}
